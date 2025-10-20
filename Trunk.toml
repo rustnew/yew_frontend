@@ -1,0 +1,15 @@
+[serve]
+address = "127.0.0.1"
+port = 3000
+reload = true
+open = true
+
+[build.wasm]
+target= "src/main.rs"
+
+[build]
+file = "index.html"
+
+
+[serve.static]
+dir = "static"
